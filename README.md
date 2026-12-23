@@ -27,6 +27,7 @@ The repository is organized by topic so related patterns are easy to review toge
 │   ├── lc_1524_number_of_subarray_with_odd_sum.py
 │   ├── lc_1658_minimum_operations_to_reduce_x_to_zero.py
 │   ├── lc_1882_process_tasks_using_servers.py
+│   ├── lc_1961_check_if_string_is_a_prefix_of_array.py
 │   ├── lc_1979_greatest_common_divisor_of_array.py
 │   ├── lc_2069_walking_robot_simulation_II.py
 │   ├── lc_2091_removing_minimum_and_maximum.py
@@ -60,6 +61,10 @@ The repository is organized by topic so related patterns are easy to review toge
 │   ├── lc_94_binary_tree_inorder_traversal.py
 │   ├── lc_95_unique_binary_search_trees_II.py
 │   ├── lc_96_unique_binary_search_trees.py
+│   ├── lc_98_validate_binary_search_tree.py
+│   ├── lc_99_recover_binary_search_tree.py
+│   ├── lc_100_same_tree.py
+│   ├── lc_101_symmetric_tree.py
 │   ├── lc_2196_create_binary_trees_from_description.py
 │   └── lc_2265_count_nodes_equal_to_average_of_subtree.py
 ├── DSA quest/
@@ -83,6 +88,7 @@ The repository is organized by topic so related patterns are easy to review toge
 │   ├── lc_20_valid_parentheses.py
 │   ├── lc_22_generate_parentheses.py
 │   ├── lc_32_longest_valid_parentheses.py
+│   ├── lc_97_interleaving_strings.py
 │   ├── lc_678_valid_parentheses_string.py
 │   ├── lc_856_score_of_parentheses.py
 │   ├── lc_921_minimum_add_to_make_parentheses_valid.py
@@ -96,6 +102,7 @@ The repository is organized by topic so related patterns are easy to review toge
 │   ├── lc_2086_minimum_number_of_buckets_to_feed_hamsters.py
 │   ├── lc_2124_check_if_all_A's_appear_before_all_B's.py
 │   ├── lc_2243_calculate_digit_sum_of_a_string.py
+│   ├── lc_2262_total_appeal_of_a_string.py
 │   ├── lc_2301_match_substring_after_replacement.py
 │   ├── lc_2914_minimum_number_of_changes_to_make_binary_string_beautiful.py
 │   ├── lc_3014_minimum_number_of_pushes_to_type_word_I.py
@@ -103,6 +110,7 @@ The repository is organized by topic so related patterns are easy to review toge
 │   ├── lc_3345_smallest_divisible_digit_product_I.py
 │   ├── lc_3498_reverse_degree_of_a_string.py
 │   ├── lc_3517_smallest_palindromic_rearrangement_I.py
+│   ├── lc_3545_minimum_deletions_for_at_most_k_distinct_characters.py
 │   ├── lc_3561_resulting_string_after_subsequent_removals.py
 │   ├── lc_3612_process_string_with_special_operations.py
 │   ├── lc_3884_first_matching_character_from_both_ends.py
@@ -154,6 +162,7 @@ The repository is organized by topic so related patterns are easy to review toge
 | `arrays/lc_1524_number_of_subarray_with_odd_sum.py` | LeetCode 1524: Number of Sub-arrays With Odd Sum |
 | `arrays/lc_1658_minimum_operations_to_reduce_x_to_zero.py` | LeetCode 1658: Minimum Operations to Reduce X to Zero |
 | `arrays/lc_1882_process_tasks_using_servers.py` | LeetCode 1882: Process Tasks Using Servers |
+| `arrays/lc_1961_check_if_string_is_a_prefix_of_array.py` | LeetCode 1961: Check If String Is a Prefix of Array |
 | `arrays/lc_1979_greatest_common_divisor_of_array.py` | LeetCode 1979: Find Greatest Common Divisor of Array |
 | `arrays/lc_2069_walking_robot_simulation_II.py` | LeetCode 2069: Walking Robot Simulation II |
 | `arrays/lc_2091_removing_minimum_and_maximum.py` | LeetCode 2091: Removing Minimum and Maximum From Array |
@@ -197,6 +206,10 @@ The repository is organized by topic so related patterns are easy to review toge
 | `binary-trees/lc_94_binary_tree_inorder_traversal.py` | LeetCode 94: Binary Tree Inorder Traversal |
 | `binary-trees/lc_95_unique_binary_search_trees_II.py` | LeetCode 95: Unique Binary Search Trees II |
 | `binary-trees/lc_96_unique_binary_search_trees.py` | LeetCode 96: Unique Binary Search Trees |
+| `binary-trees/lc_98_validate_binary_search_tree.py` | LeetCode 98: Validate Binary Search Tree |
+| `binary-trees/lc_99_recover_binary_search_tree.py` | LeetCode 99: Recover Binary Search Tree |
+| `binary-trees/lc_100_same_tree.py` | LeetCode 100: Same Tree |
+| `binary-trees/lc_101_symmetric_tree.py` | LeetCode 101: Symmetric Tree |
 
 ### Strings
 
@@ -205,6 +218,7 @@ The repository is organized by topic so related patterns are easy to review toge
 | `strings/lc_20_valid_parentheses.py` | LeetCode 20: Valid Parentheses |
 | `strings/lc_22_generate_parentheses.py` | LeetCode 22: Generate Parentheses |
 | `strings/lc_32_longest_valid_parentheses.py` | LeetCode 32: Longest Valid Parentheses |
+| `strings/lc_97_interleaving_strings.py` | LeetCode 97: Interleaving String |
 | `strings/lc_678_valid_parentheses_string.py` | LeetCode 678: Valid Parentheses String |
 | `strings/lc_856_score_of_parentheses.py` | LeetCode 856: Score of Parentheses |
 | `strings/lc_921_minimum_add_to_make_parentheses_valid.py` | LeetCode 921: Minimum Add to Make Parentheses Valid |
@@ -218,6 +232,7 @@ The repository is organized by topic so related patterns are easy to review toge
 | `strings/lc_2086_minimum_number_of_buckets_to_feed_hamsters.py` | LeetCode 2086: Minimum Number of Food Buckets to Feed the Hamsters |
 | `strings/lc_2124_check_if_all_A's_appear_before_all_B's.py` | LeetCode 2124: Check if All A's Appear Before All B's |
 | `strings/lc_2243_calculate_digit_sum_of_a_string.py` | LeetCode 2243: Calculate Digit Sum of a String |
+| `strings/lc_2262_total_appeal_of_a_string.py` | LeetCode 2262: Total Appeal of a String |
 | `strings/lc_2301_match_substring_after_replacement.py` | LeetCode 2301: Match Substring After Replacement |
 | `strings/lc_2914_minimum_number_of_changes_to_make_binary_string_beautiful.py` | LeetCode 2914: Minimum Number of Changes to Make Binary String Beautiful |
 | `strings/lc_3014_minimum_number_of_pushes_to_type_word_I.py` | LeetCode 3014: Minimum Number of Pushes to Type Word I |
@@ -225,6 +240,7 @@ The repository is organized by topic so related patterns are easy to review toge
 | `strings/lc_3345_smallest_divisible_digit_product_I.py` | LeetCode 3345: Smallest Divisible Digit Product I |
 | `strings/lc_3498_reverse_degree_of_a_string.py` | LeetCode 3498: Reverse Degree of a String |
 | `strings/lc_3517_smallest_palindromic_rearrangement_I.py` | LeetCode 3517: Smallest Palindromic Rearrangement I |
+| `strings/lc_3545_minimum_deletions_for_at_most_k_distinct_characters.py` | LeetCode 3545: Minimum Deletions for at Most K Distinct Characters |
 | `strings/lc_3561_resulting_string_after_subsequent_removals.py` | LeetCode 3561: Resulting String After Adjacent Removals |
 | `strings/lc_3612_process_string_with_special_operations.py` | LeetCode 3612: Process String with Special Operations I |
 | `strings/lc_3751_total_waviness_of_numbers_in_range_I.py` | LeetCode 3751: Total Waviness of Numbers in Range I |
@@ -260,7 +276,7 @@ The repository is organized by topic so related patterns are easy to review toge
 | --- | --- |
 | `DSA quest/Array I/` | Practice questions `Q1.py` to `Q3.py` |
 | `DSA quest/Array II/` | Practice questions `Q1.py` to `Q3.py` |
-| `DSA quest/Monotonic Stack I/` | Practice question `Q1.py` |
+| `DSA quest/Monotonic Stack I/` | Practice questions `Q1.py` to `Q3.py` |
 | `DSA quest/Stack /` | Practice questions `Q1.py` to `Q3.py` |
 
 
